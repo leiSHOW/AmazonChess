@@ -1,0 +1,10 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: 中间目录(x64\Debug\)包含从另一个项目(AlphaBetaTree.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  AlphaBeta.cpp
+  AmazonAI.cpp
+  communicateFunction.cpp
+D:\亚马逊棋\Valkyria-CDUT\Valkyria-CDUT\AlphaBetaTree\communicateFunction.cpp(236,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  evaluateFunction.cpp
+  SearchEngine.cpp
+  AITool.cpp
+  正在生成代码...
+  AlphaBetaTree.vcxproj -> D:\亚马逊棋\Valkyria-CDUT\Valkyria-CDUT\x64\Debug\Valkyria.exe
